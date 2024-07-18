@@ -2,7 +2,7 @@
 [Demo](https://github.com/benzookapi/shopify-deferred-purchase-sample-app/assets/899580/a94e9a3d-6a25-4659-9a5d-34b59b461723)
 
 # Payment error testing with PayPal
-<img width="686" alt="Screenshot 2023-09-19 at 22 36 23" src="https://github-production-user-asset-6210df.s3.amazonaws.com/899580/268975261-5f70d6c4-407f-48b2-a00c-bc3472947ab9.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240708%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240708T104332Z&X-Amz-Expires=300&X-Amz-Signature=d6aee446b3b31022d6ee561307606ae2e3d4fb16dfdd4258eeaa0c94ba237bda&X-Amz-SignedHeaders=host&actor_id=51451931&key_id=0&repo_id=663070638">
+<img width="686" alt="Screenshot 2023-09-19 at 22 36 23" src="https://github-production-user-asset-6210df.s3.amazonaws.com/899580/268975261-5f70d6c4-407f-48b2-a00c-bc3472947ab9.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240718%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240718T012532Z&X-Amz-Expires=300&X-Amz-Signature=8f93532efa21ad5bd36fe99cf1cb29a38a148f31cef279dd1fc9a95c2f464651&X-Amz-SignedHeaders=host&actor_id=899580&key_id=0&repo_id=663070638">
 
 ## Steps
 - You can test the payment mandate error as [another subscription sample app](../../shopify-subscription-sample-app/wiki#payment-error-testing-with-paypal) does.
